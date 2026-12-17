@@ -1,0 +1,13 @@
+.nav-item-hover {
+  transition: transform 0.3s ease;
+}
+
+.nav-item-hover:hover {
+  transform: scale(1.08);
+  background-color: #526ca3;
+}
+
+.Sidebar-link{
+   
+}
+
